@@ -1,0 +1,4 @@
+com.agent.client.executor.impl.SimulatedAgentExecutor
+com.agent.client.executor.impl.HttpAgentExecutor
+com.agent.client.executor.impl.ShellScriptExecutor
+com.agent.client.executor.impl.JsoupAgentExecutor
